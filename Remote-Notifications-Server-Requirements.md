@@ -34,3 +34,4 @@
 - Implement scheduled job to run on fairly frequent intervals (every 30 minutes?)
   - Figure out what users to send notifications to based on upcoming lessons.
   - Call the Google FCM REST API to send each message to each client device based on users_devices.
+- If desired, can also add UI to send custom messages to selected (or all) users.
